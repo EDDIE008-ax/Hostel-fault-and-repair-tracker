@@ -32,6 +32,6 @@ function getMonthName(monthNumber){
     
 }
 
-console.log(getMonthName(4));
+console.log(getMonthName(7));
 
 module.exports = getMonthName;
