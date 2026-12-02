@@ -1,9 +1,8 @@
 function getMonthName(monthnumber){
-    const months = ["January","Febuary","March","April","May","June","July","August","September","October","November","December"];
+    const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
     
-    if(monthnumber > 12 || monthnumber <1){
-        return "invalid month";
-    } else if(monthnumber === 1){
+    
+    if(monthnumber === 1){
         return months[0];
     } else if(monthnumber === 2){
         return months[1];
@@ -27,9 +26,11 @@ function getMonthName(monthnumber){
         return months[10];
     } else if(monthnumber === 12){
         return months[11];
+    } else{
+        return "Invalid Month";
     }
 
 }
 
     console.log(getMonthName(8));
-    module.exports = getMonthName;
+    module.exports = getMonthName
